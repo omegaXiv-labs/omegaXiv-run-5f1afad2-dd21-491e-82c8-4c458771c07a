@@ -1,0 +1,23 @@
+[
+  {
+    "path": "paper/figures/iter_1/fig_main_results.pdf",
+    "width": 2880,
+    "height": 864,
+    "pixel_variance": 1002.9914126475117,
+    "readable": true
+  },
+  {
+    "path": "paper/figures/iter_1/fig_stability_tradeoff.pdf",
+    "width": 2736,
+    "height": 864,
+    "pixel_variance": 684.5727646892826,
+    "readable": true
+  },
+  {
+    "path": "paper/figures/iter_1/fig_ablation_pooled_gap.pdf",
+    "width": 2880,
+    "height": 864,
+    "pixel_variance": 3028.8996968221977,
+    "readable": true
+  }
+]
